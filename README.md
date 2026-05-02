@@ -5,10 +5,9 @@ This application allows admins to manage members, assign projects & tasks, and e
 
 ---
 
-## 🌐 Live Preview
+## 🌐 Live Preview :- https://team-task-manager-2qbp.vercel.app/
 
-🔗 **Frontend:** https://your-frontend-link.vercel.app
-🔗 **Backend API:** https://your-backend-link.onrender.com
+
 
 > ⚠️ Note: Backend may take a few seconds to wake up if hosted on free tier.
 
